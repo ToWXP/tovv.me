@@ -1,0 +1,16 @@
+node_modules
+.ssr
+*.local
+.DS_Store
+
+# design references, not part of the site
+/*.avif
+/*.webp
+/*.png
+/*.jpg
+
+# 3D render working files
+render/node_modules
+render/cache
+render/prev
+render/hero-screen.png
