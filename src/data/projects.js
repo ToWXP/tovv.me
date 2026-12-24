@@ -78,6 +78,20 @@ export const projects = [
     },
   },
   {
+    id: 'ccna1',
+    name: 'CCNA 1 Training',
+    type: 'Exam training',
+    address: 'towxp.github.io/ccna1',
+    url: 'https://towxp.github.io/ccna1/',
+    source: `${GITHUB}/ccna1`,
+    updated: '2026-12-24',
+    language: 'Romanian',
+    builtWith: 'React, Vite',
+    screenshot: '/img/shots/ccna1.webp',
+    summary:
+      'Course and mock exams for the CCNA 1 test. 14 lessons, 326 explained questions, a subnetting trainer and four labs with a simplified IOS terminal. Not affiliated with Cisco.',
+  },
+  {
     id: 'bacinfo',
     name: 'BAC Antrenament',
     type: 'Exam training',
