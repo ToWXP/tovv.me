@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react'
-import { GITHUB, projects } from '../data/projects.js'
+import { workingOn } from '../data/news.js'
 
 function Today() {
   // Set after mounting: the prerendered page can't know the visitor's date.
@@ -23,26 +23,12 @@ export default function Masthead() {
         </div>
         <img className="masthead-machine" src="/img/hero.webp" width="800" height="600" alt="" fetchPriority="high" />
       </div>
-      <nav className="navbar" aria-label="Main">
-        <ul>
-          {projects
-            .filter((p) => p.hosted)
-            .map((p) => (
-              <li key={p.id}>
-                <a href={p.url}>{p.name}</a>
-              </li>
-            ))}
-          <li>
-            <a href="#projects">All projects</a>
-          </li>
-          <li>
-            <a href={GITHUB}>GitHub</a>
-          </li>
-        </ul>
-        <span className="navbar-date">
-          <Today />
-        </span>
-      </nav>
+      <div className="infobar">
+        <p>
+          <strong>Working on</strong> {workingOn.name} <span>{workingOn.address}</span>
+        </p>
+        <Today />
+      </div>
     </header>
   )
 }

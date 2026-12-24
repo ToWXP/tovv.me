@@ -1,3 +1,6 @@
+// What the bar at the top says you are working on.
+export const workingOn = { name: 'Cisco Quiz', address: 'cisco.tovv.me' }
+
 // Newest first.
 export const news = [
   { date: '2026-12-24', text: 'musictype now finds the lyrics by itself, from the name of the song.' },

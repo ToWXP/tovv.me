@@ -18,7 +18,7 @@ GitHub Pages only serves what is in `docs/`, so run `npm run build` before commi
 2. Put `<id>-16.png` and `<id>-32.png` in `public/icons/`, and a 480x360 screenshot in `public/img/shots/`.
 3. Give it a `hosted` block if it should also get a column at the top of the page.
 
-News items are in `src/data/news.js`, newest first.
+News items are in `src/data/news.js`, newest first. The `workingOn` line at the top of that file is what the bar under the banner shows.
 
 ## GitHub Pages settings
 
