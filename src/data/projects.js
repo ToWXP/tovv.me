@@ -112,12 +112,12 @@ export const projects = [
     address: 'towxp.github.io/calc-platform',
     url: 'https://towxp.github.io/calc-platform/',
     source: `${GITHUB}/calc-platform`,
-    updated: '2026-03-17',
+    updated: '2026-12-24',
     language: 'Romanian',
     builtWith: 'React, Vite',
     screenshot: '/img/shots/calc-platform.webp',
     summary:
-      'Course notes on using operating systems, in 16 chapters from the Linux file system to embedded systems. Searchable by chapter or key term.',
+      'A course on using Linux and operating systems, in 16 chapters with worked examples and 71 exercises. It has review questions, a searchable list of commands and room for your own notes.',
   },
   {
     id: 'game-backlog',
@@ -154,12 +154,12 @@ export const projects = [
     address: 'towxp.github.io/musictype',
     url: 'https://towxp.github.io/musictype/',
     source: `${GITHUB}/musictype`,
-    updated: '2026-07-17',
+    updated: '2026-12-24',
     language: 'English',
-    builtWith: 'HTML and JavaScript, one file',
+    builtWith: 'HTML, CSS and JavaScript',
     screenshot: '/img/shots/musictype.webp',
     summary:
-      'A typing trainer that uses song lyrics you paste in yourself. It shows speed and accuracy as you type and charts your last 20 results for each song.',
+      'A typing trainer that uses song lyrics. Type the name of a song and it finds the words on lrclib.net, then shows your speed line by line and lets you practise the lines you missed.',
   },
   {
     id: 'esp-boy',
