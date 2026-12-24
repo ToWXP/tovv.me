@@ -14,3 +14,6 @@ render/node_modules
 render/cache
 render/prev
 render/hero-screen.png
+
+# source material for other projects
+/html
