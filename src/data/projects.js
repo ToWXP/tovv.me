@@ -126,12 +126,12 @@ export const projects = [
     address: 'towxp.github.io/pico8-games',
     url: 'https://towxp.github.io/pico8-games/',
     source: `${GITHUB}/pico8-games`,
-    updated: '2026-09-09',
+    updated: '2026-12-24',
     language: 'English',
     builtWith: 'PICO-8',
     screenshot: '/img/shots/pico8-games.webp',
     summary:
-      'Games made in PICO-8 that run in the browser. Currently one: a first person maze shooter with a minimap, locked doors and limited ammunition.',
+      'Four games made in PICO-8, played in the browser on a page styled as an old media player. Three platformers and a first person maze shooter.',
   },
   {
     id: 'musictype',
@@ -146,6 +146,20 @@ export const projects = [
     screenshot: '/img/shots/musictype.webp',
     summary:
       'A typing trainer that uses song lyrics you paste in yourself. It shows speed and accuracy as you type and charts your last 20 results for each song.',
+  },
+  {
+    id: 'esp-boy',
+    name: 'ESP Boy',
+    type: 'Handheld console',
+    address: 'Source code only',
+    url: null,
+    source: `${GITHUB}/esp-boy`,
+    updated: '2026-12-24',
+    language: 'English',
+    builtWith: 'Arduino, Peanut-GB',
+    screenshot: '/img/shots/esp-boy.webp',
+    summary:
+      'A DIY handheld that runs original monochrome Game Boy games on an ESP32 with a 1.8 inch screen. The repository has a build guide, the firmware and 3D models for printing the case. No games are included.',
   },
   {
     id: 'rk68-custom-software',

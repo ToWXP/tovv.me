@@ -1,5 +1,6 @@
 // Newest first.
 export const news = [
+  { date: '2026-12-24', text: 'The ESP Boy build files are on GitHub.' },
   { date: '2026-12-24', text: 'USO, Cisco and Info now have their own addresses on tovv.me.' },
   { date: '2026-12-20', text: 'Rețele Quiz is online, with past papers and Cisco IOS labs.' },
   { date: '2026-12-20', text: 'USO Quiz has been redesigned, with separate pages and progress tracking.' },
